@@ -9,3 +9,6 @@ With two steps, you can enable the Basic Authentication in Spring Security Confi
 
 
 http://websystique.com/spring-security/secure-spring-rest-api-using-basic-authentication/
+
+Explained in Simple Words : 
+https://www.quora.com/How-can-I-implement-Spring-Security-in-simple-words
