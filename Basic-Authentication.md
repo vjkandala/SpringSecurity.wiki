@@ -12,3 +12,4 @@ http://websystique.com/spring-security/secure-spring-rest-api-using-basic-authen
 
 Explained in Simple Words : 
 https://www.quora.com/How-can-I-implement-Spring-Security-in-simple-words
+https://www.quora.com/How-do-I-secure-the-REST-API-in-Spring-Boot
