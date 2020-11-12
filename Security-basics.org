@@ -7,6 +7,10 @@ Authentication
 * * Certificates
 * * Token
 
+Authorization
+* * Roles
+* * Privilages
+
 
 
 * HTTP Basic Authentication
