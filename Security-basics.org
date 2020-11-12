@@ -28,3 +28,4 @@ Basics : https://www.youtube.com/watch?v=EPd-u8ibXBY&list=PLVApX3evDwJ1d0lKKHssP
 * Token Based Authentication
 * Authorities and Roles
 *  SSL and HTTPS
+https://www.youtube.com/watch?v=cle8avHVCQY&list=PLVApX3evDwJ1d0lKKHssPQvzv2Ao3e__Q&index=7
