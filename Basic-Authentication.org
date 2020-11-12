@@ -32,3 +32,10 @@ void configure(AuthenticationManagerBuilder auth)
 
 @Override
 void configure(HttpSecurity http)
+
+
+Role based Authentication 
+
+http.authorizeRequests()
+            .antMatchers("/admin/**").roles("ADMIN")
+            .antMatcher("/profile/**").role("PROFILE")
