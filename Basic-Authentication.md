@@ -13,3 +13,22 @@ http://websystique.com/spring-security/secure-spring-rest-api-using-basic-authen
 Explained in Simple Words : 
 https://www.quora.com/How-can-I-implement-Spring-Security-in-simple-words
 https://www.quora.com/How-do-I-secure-the-REST-API-in-Spring-Boot
+
+https://www.youtube.com/watch?v=hF-iMHpl970&list=PLVApX3evDwJ1d0lKKHssPQvzv2Ao3e__Q&index=11
+
+Header - Authentication - Basic encoded
+username:password encoded
+
+
+Basic Authentication 
+
+@EnableWebSecurity
+@Configuration
+class WebConfig extends WebSecurityConfigurationAdapter
+
+@override
+void configure(AuthenticationManagerBuilder auth)
+
+
+@Override
+void configure(HttpSecurity http)
