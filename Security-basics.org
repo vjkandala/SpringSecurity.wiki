@@ -14,7 +14,10 @@ Basics : https://www.youtube.com/watch?v=EPd-u8ibXBY&list=PLVApX3evDwJ1d0lKKHssP
 
 
 * HTTP Basic Authentication
-* Form Basec Authentication
+* Form Basec Authentication - https://www.youtube.com/watch?v=YMiAgD6sfyU&list=PLVApX3evDwJ1d0lKKHssPQvzv2Ao3e__Q&index=5
+   Session - Server send cookie which includes session to UI 
+
+
 * Token Based Authentication
 * Authorities and Roles
 *  SSL and HTTPS
