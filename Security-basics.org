@@ -1,15 +1,15 @@
 Basics : https://www.youtube.com/watch?v=EPd-u8ibXBY&list=PLVApX3evDwJ1d0lKKHssPQvzv2Ao3e__Q
 
 * Authentication(Who are you) and Authorization(What you are allowed to do): 
-Authentication
-* * HTTP Authentication
-* *  Form Authentication
-* * Certificates
-* * Token
+* * Authentication
+1. HTTP Authentication
+2. Form Authentication
+3. Certificates
+4. Token
 
-Authorization
-* * Roles
-* * Privilages
+* * Authorization
+1. Roles
+2. Privilages
 
 
 
