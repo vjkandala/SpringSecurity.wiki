@@ -1,0 +1,39 @@
+JWT - Json Web Token Structure https://www.youtube.com/watch?v=x6bzYyMY0GA&list=PLVApX3evDwJ1d0lKKHssPQvzv2Ao3e__Q&index=4
+
+* Header
+* Payload
+* Signature 
+
+JWT
+
+Class JWTAuthenticationFilter extends UserNamePasswordAuthenticationFilter
+
+@Autowired
+AuthenticationManager 
+
+
+@Override 
+attemptAuthentication
+
+@Override
+successAuthentication
+
+
+Class JWTAuthorizationFilter extends BasicAuthorizationFilter
+
+https://www.youtube.com/watch?v=xrxWc7TG0zA&list=PLVApX3evDwJ1d0lKKHssPQvzv2Ao3e__Q&index=30
+
+@override
+doFilterInternal 
+
+- In the header fetch the JWT Token and check user with the Database
+
+
+For token based authentication - csrf is not required and need to be disabled
+
+http.csrf().disable().sessionManagement().sessionCreationPolicy(SessionCreationPolicy.STATELESS).and.
+addFilter(new JWTAuthenticationFilter(authenticationManager)).
+addFilter(new JWTAuthorizationFilter(authenticationManager,this.authenticationEntryPoint,this.userRepository)).
+authorizeRequests(). *****
+
+
