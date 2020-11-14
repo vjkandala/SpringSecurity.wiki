@@ -1,0 +1,56 @@
+KoushikKotawal - JavaBrains
+Five Core Concepts : 
+
+Authentication - Who are you ?
+Authorization - 
+Principal
+Granted authority
+Role
+
+Knowledge Based authentication = User enters UserName and Password 
+
+Possession Based Authentication = OTP or SMS
+
+Multibased Authentication = Knowledge based authentication + possession based authentication
+
+Authorization = Are they Allowed to do
+
+Principal = Currently logged In user 
+
+Granted Authority - Bunch of Permission to do particular action
+
+Role - 
+
+AuthenticationManager - Manages the security in the application and does operation in the authenticate()
+
+Using AuthenticationManagerBuilder will connect to AuthenticationManager 
+
+Steps : 
+Get Hold of AuthenticationManagerBuilder
+
+Set the configuration of it
+
+
+Class config extends WebSecurityConfigurerAdapter
+
+
+Spring Security has UserDetailsService and UserDetails
+
+AuthenticationManager - > AuthenticationProvider - authenticate() - UserDetailService - loadByUserName called returns User Principal
+
+
+OAuth 
+
+Resource
+
+Resource Owner 
+
+Resource Server 
+
+Client 
+
+AuthorizationServer
+
+1. Authorization Code Flow
+
+2. Implicit Flow
